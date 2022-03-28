@@ -15,18 +15,18 @@ Ik kan dit testen doormiddel van deze firefox browser addon: [Web Developer](htt
 Een site waar ik dichtbij sta is: [Waterkaarten](https://waterkaarten.app/) ik heb in deze site veel uren zitten, dus een mooie test om te kijken wat dit doet:
 
 Als ik op de knop 'hide images' klik, kan ik alle images weg halen en dat geeft dit resultaat, van:<br>
-![Images on](../img/images_on.png)
+![Images on](./img/images_on.png)
 Naar:<br>
-![Images off](../img/images_off.png)
+![Images off](./img/images_off.png)
 
 Als ik hier naar kijk schrik ik een beetje, de site waar ik al een tijdje mee aan de gang ben bestaat zoals ik weet uit heel veel afbeeldingen, zonder de afbeeldingen kan niemand zich er weg wijs maken. Toch een puntje dat ik is kan opbrengen, mocht daar tijd voor zijn.
 
 Waar ik ook redelijk veel op zit is deze website: [Old school Runescape wiki](https://oldschool.runescape.wiki/)
 
 Als ik op de knop 'hide images' klik, kan ik alle images weg halen en dat geeft dit resultaat: van: <br>
-![Images on](../img/images_on_rs.png)
+![Images on](./img/images_on_rs.png)
 naar:<br>
-![Images off](../img/images_off_rs.png)
+![Images off](./img/images_off_rs.png)
 
 Hieruit kan ik concluderen dat deze site nog zeker bruikbaar is als de images weg gelaten zijn, een mooi moment om tot het inzicht te komen dat alleen maar images gebruiken niet handig kan zijn.
 
@@ -49,9 +49,9 @@ Kan ik de Javascript tijdelijk uitzetten om te kijken wat het doet.
 ### Aantal sites waar dit problemen oplevert
 
 Als ik de Javascript uitzet dan geeft dat dit resultaat, van:<br>
-![Javascript on](../img/images_on.png)
+![Javascript on](./img/images_on.png)
 Naar:<br>
-![Javascript off](../img/images_on.png)
+![Javascript off](./img/images_on.png)
 
 Als ik zo kijk naar de [Waterkaarten](https://waterkaarten.app) website ben ik eigenlijk best trots, naast dat de header niet meer mooi mee scaled en kleurt en dat het YouTube inline block het niet meer doet ziet de site er nog best netjes uit, de gebruiker kan zich nog steeds weg wijs maken.
 Wat me ook opvalt is dat de website gigantisch sneller laad, toch een puntje om naar te kijken.
@@ -59,9 +59,9 @@ Wat me ook opvalt is dat de website gigantisch sneller laad, toch een puntje om 
 Als ik dezelfde site gebruik zoals ik bij de images uitzet deed: [Old school Runescape wiki](https://oldschool.runescape.wiki/)
 
 Als ik de Javascript uitzet dan geeft dat dit resultaat, van:<br>
-![Javascript on](../img/images_on_rs.png)
+![Javascript on](./img/images_on_rs.png)
 Naar:<br>
-![Javascript off](../img/images_on_rs.png)
+![Javascript off](./img/images_on_rs.png)
 
 Er breekt niks op deze website, de site is erg netjes opgebouwd dat komt dan waarschijnlijk doordat het een wiki is, de wiki zelf hoeft niet heel veel Javascript te bevatten en zo te zien is dat ook niet zo.
 
